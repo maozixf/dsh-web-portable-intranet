@@ -1,0 +1,13 @@
+# Runtime state and locally generated credentials
+.dsh-web-password
+.dsh-auth-mode
+dsh-data/
+logs/
+runtime/
+.runtime/
+
+# Local dependencies and environment overrides
+node_modules/
+.env
+.env.*
+!.env.example
